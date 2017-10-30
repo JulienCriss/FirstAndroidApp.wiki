@@ -15,4 +15,4 @@ Business name
 * * Hours of operation
 
 ### **Implementation Result:**
-
+![Result](https://github.com/JulienCriss/FirstAndroidApp/blob/master/final_result.png)
